@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+cmake-build-*/
+
+# Compiled shaders
+*.spv
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+
+# Editor
+*.swp
+*.swo
+*~
+
+# CMake
+compile_commands.json
+CMakeUserPresets.json
+
+# Environment
+.env
